@@ -1,0 +1,69 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:30:26,067 [    INFO] Validating 40 files
+2026-12-13 04:30:35,077 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:30:35,759 [    INFO] [1/40] sub-TC6/sub-TC6_ses-20190320_obj-18hbwq8_ecephys.nwb: OK
+2026-12-13 04:30:35,899 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:30:36,247 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:30:36,375 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:30:36,453 [    INFO] [2/40] sub-TC6/sub-TC6_ses-20190320_obj-1lnb0yz_ecephys.nwb: OK
+2026-12-13 04:30:36,463 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:30:36,809 [    INFO] [3/40] sub-TC6/sub-TC6_ses-20190320_obj-ohakmi_ecephys.nwb: OK
+2026-12-13 04:30:36,881 [    INFO] [4/40] sub-TC6/sub-TC6_ses-20190320_obj-19h11j5_ecephys.nwb: OK
+2026-12-13 04:30:37,012 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:30:37,080 [    INFO] [5/40] sub-TC20/sub-TC20_ses-20191127_obj-7hvry3_ecephys.nwb: OK
+2026-12-13 04:30:37,211 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:30:37,356 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:30:37,543 [    INFO] [6/40] sub-TC20/sub-TC20_ses-20191127_obj-hu2qdr_ecephys.nwb: OK
+2026-12-13 04:30:37,760 [    INFO] [7/40] sub-TC19/sub-TC19_ses-20191125_obj-naaulh_ecephys.nwb: OK
+2026-12-13 04:30:37,802 [    INFO] [8/40] sub-TC20/sub-TC20_ses-20191127_obj-15djye_ecephys.nwb: OK
+2026-12-13 04:30:37,962 [    INFO] [9/40] sub-TC20/sub-TC20_ses-20191127_obj-1lx0hmq_ecephys.nwb: OK
+2026-12-13 04:30:38,418 [    INFO] [10/40] sub-TC19/sub-TC19_ses-20191125_obj-fbtjk7_ecephys.nwb: OK
+2026-12-13 04:30:38,816 [    INFO] [11/40] sub-TC19/sub-TC19_ses-20191125_obj-170ls42_ecephys.nwb: OK
+2026-12-13 04:30:39,246 [    INFO] [12/40] sub-TC19/sub-TC19_ses-20191125_obj-1whi779_ecephys.nwb: OK
+2026-12-13 04:30:39,286 [    INFO] [13/40] sub-TC5/sub-TC5_ses-20190302_obj-1r17jwb_ecephys.nwb: OK
+2026-12-13 04:30:39,455 [    INFO] [14/40] sub-TC5/sub-TC5_ses-20190302_obj-fww7zb_ecephys.nwb: OK
+2026-12-13 04:30:39,668 [    INFO] [15/40] sub-TC5/sub-TC5_ses-20190302_obj-cojoz8_ecephys.nwb: OK
+2026-12-13 04:30:40,331 [    INFO] [16/40] sub-TC5/sub-TC5_ses-20190302_obj-w649l8_ecephys.nwb: OK
+2026-12-13 04:30:40,356 [    INFO] [17/40] sub-TC18/sub-TC18_ses-20191120_obj-pwtqx7_ecephys.nwb: OK
+2026-12-13 04:30:40,602 [    INFO] [18/40] sub-TC18/sub-TC18_ses-20191120_obj-1pc5ijg_ecephys.nwb: OK
+2026-12-13 04:30:40,744 [    INFO] [19/40] sub-TC18/sub-TC18_ses-20191120_obj-1lz3jca_ecephys.nwb: OK
+2026-12-13 04:30:41,418 [    INFO] [20/40] sub-TC18/sub-TC18_ses-20191120_obj-6x66hm_ecephys.nwb: OK
+2026-12-13 04:30:41,523 [    INFO] [21/40] sub-TC16/sub-TC16_ses-20191118_obj-11sw2aw_ecephys.nwb: OK
+2026-12-13 04:30:41,645 [    INFO] [22/40] sub-TC16/sub-TC16_ses-20191118_obj-1s247w_ecephys.nwb: OK
+2026-12-13 04:30:41,842 [    INFO] [23/40] sub-TC16/sub-TC16_ses-20191118_obj-1v9q95y_ecephys.nwb: OK
+2026-12-13 04:30:42,530 [    INFO] [24/40] sub-TC9/sub-TC9_ses-20190402_obj-uoycvb_ecephys.nwb: OK
+2026-12-13 04:30:42,541 [    INFO] [25/40] sub-TC16/sub-TC16_ses-20191118_obj-180rjm7_ecephys.nwb: OK
+2026-12-13 04:30:42,938 [    INFO] [26/40] sub-TC9/sub-TC9_ses-20190402_obj-kgovqu_ecephys.nwb: OK
+2026-12-13 04:30:42,949 [    INFO] [27/40] sub-TC9/sub-TC9_ses-20190402_obj-122r4vw_ecephys.nwb: OK
+2026-12-13 04:30:43,498 [    INFO] [28/40] sub-TC7/sub-TC7_ses-20190321_obj-1wkcp1_ecephys.nwb: OK
+2026-12-13 04:30:43,667 [    INFO] [29/40] sub-TC9/sub-TC9_ses-20190402_obj-qojv1k_ecephys.nwb: OK
+2026-12-13 04:30:43,813 [    INFO] [30/40] sub-TC7/sub-TC7_ses-20190321_obj-9s1ixd_ecephys.nwb: OK
+2026-12-13 04:30:44,117 [    INFO] [31/40] sub-TC7/sub-TC7_ses-20190321_obj-ipptgm_ecephys.nwb: OK
+2026-12-13 04:30:44,618 [    INFO] [32/40] sub-TC7/sub-TC7_ses-20190321_obj-1iejpb0_ecephys.nwb: OK
+2026-12-13 04:30:44,854 [    INFO] [33/40] sub-TC17/sub-TC17_ses-20191119_obj-4aie44_ecephys.nwb: OK
+2026-12-13 04:30:45,015 [    INFO] [34/40] sub-TC17/sub-TC17_ses-20191119_obj-1hh7e4d_ecephys.nwb: OK
+2026-12-13 04:30:45,103 [    INFO] [35/40] sub-TC17/sub-TC17_ses-20191119_obj-1ff8ns3_ecephys.nwb: OK
+2026-12-13 04:30:45,501 [    INFO] [36/40] sub-TC17/sub-TC17_ses-20191119_obj-1ikssdf_ecephys.nwb: OK
+2026-12-13 04:30:45,824 [    INFO] [37/40] sub-TC12/sub-TC12_ses-20190528_obj-14z69t8_ecephys.nwb: OK
+2026-12-13 04:30:45,877 [    INFO] [38/40] sub-TC12/sub-TC12_ses-20190528_obj-1os5wbm_ecephys.nwb: OK
+2026-12-13 04:30:46,105 [    INFO] [39/40] sub-TC12/sub-TC12_ses-20190528_obj-1n8m685_ecephys.nwb: OK
+2026-12-13 04:30:46,416 [    INFO] [40/40] sub-TC12/sub-TC12_ses-20190528_obj-1og567r_ecephys.nwb: OK
+2026-12-13 04:30:47,555 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 40
+By severity:
+  INFO: 40
+By validator:
+  dandi: 40
+By standard:
+  DANDI-LAYOUT: 40
+2026-12-13 04:30:47,555 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.30.23Z-3912.log
+2026-12-13 04:30:48,206 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.30.48Z-14297.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
